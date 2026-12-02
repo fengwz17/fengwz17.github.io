@@ -53,6 +53,10 @@ disableKinds = ["taxonomy", "term", "RSS"]
       name = 'Talks'
       url = '#talks'
       weight = 7
+    [[languages.en.menu.main]]
+      name = 'Blog'
+      url = '/blog/'
+      weight = 8
       
 [params]
   profilePicture = "images/WechatIMG484.jpg"
