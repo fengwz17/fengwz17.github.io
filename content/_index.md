@@ -14,6 +14,7 @@ Contact me: fengwz##ios.ac.cn (replace ## to @)
 <!-- **My [resume](files/WeizhiFengCV.pdf)**. -->
 
 # 🔥 News {#news}
+- *2026.12*: Launched my [blog](/blog/) and published my first post: [A CUDA Kernel Tutorial with 100 KernelBench Examples](/blog/kernelbench-cuda-100/)!
 - *2026.04*: &nbsp;🎉🎉 Passed my PhD thesis defense. Congrats!
 - *2026.02*: &nbsp;🎉🎉 One paper has been accepted by FM 2026 (27th International Symposium on Formal Methods). Congrats!
 - *2025.10*: &nbsp;🎉🎉 One paper has been accepted by Journal of Software (软件学报)!
