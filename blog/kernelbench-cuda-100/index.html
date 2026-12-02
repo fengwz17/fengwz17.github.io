@@ -452,7 +452,7 @@ Margin Loss</a></li>
 <h1>从零开始读懂 PyTorch 与 CUDA 算子</h1>
 <div class="revision-note">本教程从 PyTorch 使用者的视角介绍 KernelBench 的 100 个算子，结合参考代码、CUDA 片段和完整源码，学习计算规则、线程分工、内存访问与常见优化。</div>
 <p>
-近段时间在学习 cuda kernel 相关的知识，在这里用 ai 基于 KernelBench 整理了一个简易教程，帮助平时更方便地进行阅读和理解，从下面开始的内容<strong>完全由 AI 生成</strong>。</p>
+近段时间在学习 cuda kernel 相关的知识，在这里用 ai 基于 KernelBench 整理了一个简易教程，帮助平时更方便地进行阅读和理解，以下教程<strong>完全由ai撰写</strong>。</p>
 <p>这本教程介绍 100
 个算子的计算方法和代码实现。我们先从几个数开始，逐步学习张量、线程、内存和并行计算，再阅读矩阵乘、卷积和注意力等算子。</p>
 <p>阅读一个算子时，我们依次回答四个问题：<strong>输入是什么？输出怎样计算？线程怎样分工？程序怎样减少重复工作？</strong>
@@ -23748,6 +23748,32 @@ o=i\cdot s-p+k\cdot d,
 <section id="完整源码与延伸阅读" class="level2">
 <h2>2. 完整源码与延伸阅读</h2>
 <p>100 个算子均提供 PyTorch 参考、Python 入口和 CUDA 三份完整源码。点击各节末尾的源码入口即可在页内阅读和切换，代码已包含在本页中。</p>
+<p class="kernelbench-attribution">本页的 PyTorch 参考实现来自 <a href="https://github.com/ScalingIntelligence/KernelBench/tree/423217d9fda91e0c2d67e4a43bf62f96f6d104f1">KernelBench</a>。其 <a href="https://github.com/ScalingIntelligence/KernelBench/blob/423217d9fda91e0c2d67e4a43bf62f96f6d104f1/LICENSE">原始 MIT 版权与许可声明</a>全文保留如下。</p>
+<details id="kernelbench-mit-license">
+<summary>KernelBench 原始 MIT 版权与许可声明（全文）</summary>
+<div class="kernelbench-license-text" style="white-space: pre-wrap;">MIT License
+
+Copyright (c) 2023 Anne Ouyang, Simon Guo, Azalia Mirhoseini
+Scaling Intelligence Lab, Stanford University
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</div>
+</details>
 <ul>
 <li><a href="https://docs.nvidia.com/cuda/archive/12.8.0/cuda-c-programming-guide/index.html">CUDA
 C++ Programming Guide 12.8</a>：线程、内存和同步的正式说明。</li>
