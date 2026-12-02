@@ -451,6 +451,8 @@ Margin Loss</a></li>
 <main id="main"><section id="从零开始读懂-pytorch-与-cuda-算子" class="level1">
 <h1>从零开始读懂 PyTorch 与 CUDA 算子</h1>
 <div class="revision-note">本教程从 PyTorch 使用者的视角介绍 KernelBench 的 100 个算子，结合参考代码、CUDA 片段和完整源码，学习计算规则、线程分工、内存访问与常见优化。</div>
+<p>
+近段时间在学习 cuda kernel 相关的知识，在这里用 ai 基于 KernelBench 整理了一个简易教程，帮助平时更方便地进行阅读和理解，从下面开始的内容<strong>完全由 AI 生成</strong>。</p>
 <p>这本教程介绍 100
 个算子的计算方法和代码实现。我们先从几个数开始，逐步学习张量、线程、内存和并行计算，再阅读矩阵乘、卷积和注意力等算子。</p>
 <p>阅读一个算子时，我们依次回答四个问题：<strong>输入是什么？输出怎样计算？线程怎样分工？程序怎样减少重复工作？</strong>
