@@ -4,12 +4,12 @@ title: "Weizhi Feng (冯维直)'s Homepage"
 
 # About Me {#about-me}
 
-I'm a Ph.D student at the [Verification of System Software Group](https://versys.ios.ac.cn/) in the [Institute of Software, Chinese Academy of Sciences](https://www.iscas.ac.cn) (ISCAS), supervised by [Prof. Lijun Zhang](https://tis.ios.ac.cn/people/lijun-zhang/) and [Prof. Zhilin Wu](https://lcs.ios.ac.cn/~wuzl/). I previously earned a Bachelor's degree in Computer Science and Technology at the [School of EECS](https://eecs.pku.edu.cn/), Peking University. 
+I'm a Young Researcher at Shanghai AI Lab. I received my Ph.D from the [Institute of Software, Chinese Academy of Sciences](https://www.iscas.ac.cn) (ISCAS), where I was in the [Verification of System Software Group](https://versys.ios.ac.cn/), supervised by [Prof. Zhilin Wu](https://lcs.ios.ac.cn/~wuzl/) (from 2022 ~ 2026) and [Prof. Lijun Zhang](https://tis.ios.ac.cn/people/lijun-zhang/) (from 2019 ~ 2021). Before that, I received a Bachelor's degree in Computer Science and Technology at the [School of EECS](https://eecs.pku.edu.cn/), Peking University. 
 
 
 My research interest includes *Formal Verification for Software and Hardware Programs*, and *Large Language Model assisted Formal Methods*.
 
-Contact me: fengwz##ios.ac.cn (replace ## to @)
+Contact me: fengwz17##gmail.com (replace ## to @)
 
 <!-- **My [resume](files/WeizhiFengCV.pdf)**. -->
 
