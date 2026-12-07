@@ -22,7 +22,7 @@ disableKinds = ["taxonomy", "term", "RSS"]
 
     [languages.en.params]
       author = "Weizhi Feng"
-      description = "Ph.D Student in [ISCAS](https://iscas.ac.cn). Focusing on [Formal Verification](https://en.wikipedia.org/wiki/Formal_verification)(Software/Hardware/LLM)."
+      description = "Young Researcher at Shanghai AI Lab. Focusing on [Formal Verification](https://en.wikipedia.org/wiki/Formal_verification)(Software/Hardware/LLM)."
       motto = "."
     
     [[languages.en.menu.main]]

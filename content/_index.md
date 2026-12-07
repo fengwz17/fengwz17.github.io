@@ -52,6 +52,7 @@ Shidong Shen, Jinyu Liu, **Weizhi Feng**, Fu Song and Zhilin Wu in The 2025 Inte
 
 
 # Work Experience {#work-experience}
+- *2026.07 - now*, Young Researcher at Shanghai AI Lab, Shanghai, China.
 - *2024.12 - 2026.06*, Research Intern at [Ant Reasearch](https://www.antresearch.com/), Beijing, China.
 
 
@@ -60,6 +61,7 @@ Shidong Shen, Jinyu Liu, **Weizhi Feng**, Fu Song and Zhilin Wu in The 2025 Inte
 - *2015.09 - 2019.06*, School of EECS, Peking University. Computer Science and Technology, B.S.
 
 # Honors and Awards {#honors-and-awards}
+- *2026.10* CCF博士学位论文激励计划（形式化方法专委）推荐提名
 - *2024.12* First-Class Graduate Academic Scholarship. 
 
 # Talks {#invited-talks}
