@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ .Title }} · Weizhi Feng</title>
+  {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+  <link rel="stylesheet" href="{{ "blog/blog.css" | relURL }}">
+</head>
+<body>
+  <main class="blog">
+    {{ block "main" . }}{{ end }}
+  </main>
+</body>
+</html>

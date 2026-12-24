@@ -1,0 +1,21 @@
+{{ define "main" }}
+<a class="back" href="{{ "" | relURL }}">← Home</a>
+<h1>{{ .Title }}</h1>
+<div class="intro">{{ .Content }}</div>
+{{ $posts := slice }}
+{{ range .RegularPagesRecursive }}
+  {{ $posts = $posts | append (dict "title" .Title "date" (.Date.Format "2006-01-02") "category" (default "Article" .Params.category) "url" .RelPermalink "description" (default (.Summary | plainify) .Description) "draft" .Draft) }}
+{{ end }}
+{{ range .Params.legacy_posts }}
+  {{ $posts = $posts | append (dict "title" .title "date" .date "category" .category "url" (.url | relURL) "description" .description "draft" false) }}
+{{ end }}
+<ul class="posts">
+  {{ range sort $posts "date" "desc" }}
+  <li>
+    <a class="title" href="{{ .url }}">{{ .title }}</a>
+    <div class="meta"><time datetime="{{ .date }}">{{ .date }}</time> · {{ .category }}{{ if .draft }} · 草稿{{ end }}</div>
+    {{ with .description }}<p class="desc">{{ . }}</p>{{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

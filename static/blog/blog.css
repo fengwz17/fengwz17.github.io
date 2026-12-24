@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --fg: #222;
+  --muted: #666;
+  --line: #e5e5e5;
+  --link: #0b63c5;
+  --code: #f5f6f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161616; --fg: #e6e6e6; --muted: #aaa; --line: #333; --link: #6cb2ff; --code: #242424; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+.blog { max-width: 800px; margin: 0 auto; padding: 48px 20px 80px; overflow-wrap: anywhere; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+.back { font-size: 14px; color: var(--muted); }
+h1 { font-size: clamp(1.65rem, 3.7vw, 2rem); line-height: 1.3; margin: 16px 0 8px; }
+.intro { color: var(--muted); margin: 0 0 32px; }
+.intro p { margin: 0; }
+.posts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.posts li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.title { font-size: 1.15rem; font-weight: 600; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.desc { margin: 6px 0 0; font-size: 15px; }
+.post-header { padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.post-header .intro { margin: 14px 0 0; }
+.article-content h2 { font-size: 1.45rem; margin: 2em 0 .65em; }
+.article-content h3 { font-size: 1.2rem; margin: 1.5em 0 .5em; }
+.article-content p { margin: 1em 0; }
+.article-content img { max-width: 100%; height: auto; }
+.article-content blockquote { margin: 1.3em 0; padding: .05em 1em; border-left: 3px solid var(--line); color: var(--muted); }
+.article-content code { font: .9em/1.65 ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--code); padding: .12em .3em; border-radius: 4px; }
+.article-content pre { background: var(--code); border: 1px solid var(--line); padding: 14px 16px; border-radius: 7px; overflow-x: auto; }
+.article-content pre code { background: transparent; padding: 0; }
+.article-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.25em 0; }
+.article-content th, .article-content td { border: 1px solid var(--line); padding: .45em .7em; text-align: left; }
+.article-content hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
+@media (max-width: 600px) { .blog { padding: 25px 18px 56px; } }
