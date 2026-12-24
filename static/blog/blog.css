@@ -39,3 +39,21 @@ h1 { font-size: clamp(1.65rem, 3.7vw, 2rem); line-height: 1.3; margin: 16px 0 8p
 .article-content th, .article-content td { border: 1px solid var(--line); padding: .45em .7em; text-align: left; }
 .article-content hr { border: 0; border-top: 1px solid var(--line); margin: 2em 0; }
 @media (max-width: 600px) { .blog { padding: 25px 18px 56px; } }
+
+/* Markdown quotation and reference styling */
+.article-content blockquote {
+  margin: 1.5em 0;
+  padding: .65em 1.15em;
+  border-left: 4px solid var(--link);
+  border-radius: 0 6px 6px 0;
+  background: var(--code);
+  color: var(--fg);
+}
+.article-content blockquote p { margin: .35em 0; }
+.article-content .footnote-ref { font-size: .8em; font-weight: 600; }
+.article-content .footnotes { font-size: .9em; color: var(--muted); }
+.article-content .footnotes ol { padding-left: 1.6em; }
+.article-content .footnotes li { margin: .7em 0; padding-left: .2em; }
+.article-content .footnotes li p { margin: .35em 0; }
+.article-content .footnote-backref { margin-left: .35em; }
+.article-content .footnotes hr { display: none; }

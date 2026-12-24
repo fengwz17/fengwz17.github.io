@@ -10,6 +10,8 @@
 <body>
   <main class="blog">
     {{ block "main" . }}{{ end }}
+  <div class="pageviews" data-pageviews hidden style="margin:24px 0 6px;text-align:center;line-height:1.4"><span style="font-size:12px;opacity:.75" title="Approximate page loads, provided by hits.sh"><img alt="Page views" referrerpolicy="no-referrer" decoding="async" style="display:inline-block;height:20px;max-width:100%;vertical-align:middle"></span></div>
   </main>
+<script defer src="/pageviews.js"></script>
 </body>
 </html>
